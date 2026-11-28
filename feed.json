@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-28T07:47:48.711Z",
+  "generatedAt": "2026-11-28T20:01:23.512Z",
   "watch": [
     "equity",
     "bond"
   ],
   "stat": {
-    "total": 18,
+    "total": 17,
     "llm": 0,
     "stats": 6,
     "pbc": 6,
-    "sina724": 1,
+    "sina724": 0,
     "baidutop": 5
   },
   "intel": [
     {
-      "id": "feed_h4m42k6m",
+      "id": "feed_a7eudale",
       "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
       "src": "国家统计局",
       "date": "2026-11-27",
@@ -34,7 +34,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_nzhaonvb",
+      "id": "feed_5j1audrn",
       "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
       "src": "国家统计局",
       "date": "2026-11-24",
@@ -54,7 +54,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_tri9944a",
+      "id": "feed_9oxcgw34",
       "title": "10月份国民经济运行总体平稳、向新向优",
       "src": "国家统计局",
       "date": "2026-11-16",
@@ -74,7 +74,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_jen60m5v",
+      "id": "feed_d6b9kcgd",
       "title": "2026年10月份规模以上工业增加值增长4.8%",
       "src": "国家统计局",
       "date": "2026-11-16",
@@ -94,7 +94,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_5fruo0nx",
+      "id": "feed_ni4gco2k",
       "title": "2026年1—10月份全国固定资产投资基本情况",
       "src": "国家统计局",
       "date": "2026-11-16",
@@ -114,7 +114,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_kn3cg5ms",
+      "id": "feed_eoypilmi",
       "title": "2026年1—10月份全国房地产市场基本情况",
       "src": "国家统计局",
       "date": "2026-11-16",
@@ -134,7 +134,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_280gi4jn",
+      "id": "feed_d330b6h7",
       "title": "中国人民银行发布《中国金融稳定报告（2026）》",
       "src": "中国人民银行",
       "date": "2026-11-27",
@@ -154,7 +154,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_dpsfs87k",
+      "id": "feed_4vn8d473",
       "title": "中国人民银行有关部门负责人就《大额存单管理办法》答记者问",
       "src": "中国人民银行",
       "date": "2026-11-27",
@@ -174,7 +174,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_h7itznds",
+      "id": "feed_zuc6fb1k",
       "title": "中国人民银行有关部门负责人就《人民币存贷款利率管理规定》答记者问",
       "src": "中国人民银行",
       "date": "2026-11-27",
@@ -194,7 +194,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_nylqfith",
+      "id": "feed_pb4upvng",
       "title": "中国人民银行召开党的二十届五中全会精神宣讲报告会",
       "src": "中国人民银行",
       "date": "2026-11-21",
@@ -214,7 +214,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_ggdhf41e",
+      "id": "feed_q7e5s0b4",
       "title": "2026年10月金融市场运行情况",
       "src": "中国人民银行",
       "date": "2026-11-20",
@@ -234,7 +234,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_fishxu36",
+      "id": "feed_7rorh5ou",
       "title": "中国人民银行公告﹝2026﹞第29号",
       "src": "中国人民银行",
       "date": "2026-11-20",
@@ -254,33 +254,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_9pxlzcbz",
-      "title": "【西部证券孙寅：资本市场定位再强化 多渠道资金合力托底】11月27日召开的国务院常务会议对资本市场工作作出部署。西部证券…",
-      "src": "新浪财经 7x24",
-      "date": "2026-11-28",
-      "body": "【西部证券孙寅：资本市场定位再强化 多渠道资金合力托底】11月27日召开的国务院常务会议对资本市场工作作出部署。西部证券研发中心负责人孙寅在接受记者采访时表示，本次国常会进一步抬升资本市场在宏观经济框架中的战略定位，强调投融资两端均衡发展，以资本市场功能发挥服务实体经济大局。（上证报）",
-      "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahkvi2650969.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_h79onzuf",
-      "title": "董明珠直播训员工引争议",
+      "id": "feed_ijmfw8fg",
+      "title": "冯骥8千字长文刷屏：AI时代人该怎么办",
       "src": "热搜／论坛",
       "date": "2026-11-28",
-      "body": "11月26日，董明珠与魏建军同框直播时，因员工提前备好咖啡、未做现场演示以及递手机动作迟缓，当众大声训斥员工，此事引发争议。董明珠曾坦言，自己常在公司批评员工，自称并无恶意，属于“恨铁不成钢”。",
-      "url": "https://www.baidu.com/s?wd=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E8%AE%AD%E5%91%98%E5%B7%A5%E5%BC%95%E4%BA%89%E8%AE%AE&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "11月27日，《黑神话：悟空》制作人冯骥发表8000字长文探讨AI时代问题，引发热议。他指出AI革命让智力脱离肉身变成资本要素，预测文娱行业将面临超级IP垄断与腰部从业者利润微薄的两极分化。",
+      "url": "https://www.baidu.com/s?wd=%E5%86%AF%E9%AA%A58%E5%8D%83%E5%AD%97%E9%95%BF%E6%96%87%E5%88%B7%E5%B1%8F%EF%BC%9AAI%E6%97%B6%E4%BB%A3%E4%BA%BA%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -295,12 +274,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_ya8iofc7",
-      "title": "董明珠：年底推出奢侈品家电 保值十年",
+      "id": "feed_1ejvfvol",
+      "title": "胡锡进谈冯骥AI观点敲响警钟",
       "src": "热搜／论坛",
       "date": "2026-11-28",
-      "body": "近日，格力电器董事长董明珠透露，公司年底将推出限量奢侈品家电，并称用户用满10年后能按原价转手售出，目前该产品定价及技术参数均未公布。",
-      "url": "https://www.baidu.com/s?wd=%E8%91%A3%E6%98%8E%E7%8F%A0%EF%BC%9A%E5%B9%B4%E5%BA%95%E6%8E%A8%E5%87%BA%E5%A5%A2%E4%BE%88%E5%93%81%E5%AE%B6%E7%94%B5+%E4%BF%9D%E5%80%BC%E5%8D%81%E5%B9%B4&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "11月28日，胡锡进评游戏制作人冯骥谈后AI时代的长文，称其敲响最严厉的警钟，并强调不要幻想AI消灭旧岗位的同时会自然创造新岗位，呼吁边发展边治理。",
+      "url": "https://www.baidu.com/s?wd=%E8%83%A1%E9%94%A1%E8%BF%9B%E8%B0%88%E5%86%AF%E9%AA%A5AI%E8%A7%82%E7%82%B9%E6%95%B2%E5%93%8D%E8%AD%A6%E9%92%9F&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -315,12 +294,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_1xlcmnpf",
-      "title": "小鹏MONA M03月交付近1.5万台",
+      "id": "feed_3lcy04zd",
+      "title": "教中国造车的德国师傅利润只剩零头",
       "src": "热搜／论坛",
       "date": "2026-11-28",
-      "body": "11月27日小鹏汽车在广州车展公布，MONA系列累计交付破40万辆，月均近1.5万辆，MONA M03连续24个月蝉联10-20万纯电轿车销冠。",
-      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E9%B9%8FMONA+M03%E6%9C%88%E4%BA%A4%E4%BB%98%E8%BF%911.5%E4%B8%87%E5%8F%B0&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "近日，在德国柏林的工业会议上，经济学家建议大众卖给中国，称德国在汽车制造上已是发展中国家。此前大众凭燃油车红利长期获利，但在电动新赛道掉队且人力成本高。过去两年，大众在华利润缩水超九成，今年三季度纯电交付占比仅3.5%。目前中国车企正进军欧洲，欧盟加征关税筑墙自保，却难挡技术代差与产业浪潮。",
+      "url": "https://www.baidu.com/s?wd=%E6%95%99%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%BD%A6%E7%9A%84%E5%BE%B7%E5%9B%BD%E5%B8%88%E5%82%85%E5%88%A9%E6%B6%A6%E5%8F%AA%E5%89%A9%E9%9B%B6%E5%A4%B4&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -335,12 +314,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_yx5g7vf4",
-      "title": "高交会看机器人选秀101",
+      "id": "feed_askt9nh3",
+      "title": "十大券商解读国常会稳市信号",
       "src": "热搜／论坛",
       "date": "2026-11-28",
-      "body": "11月27日，深圳国际会展中心举办高交会“机器人选秀”活动。在人工智能与机器人展区，各类机器人展示格斗、足球等技能，由路人当评委现场打分。",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E4%BA%A4%E4%BC%9A%E7%9C%8B%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%89%E7%A7%80101&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "11月27日，国常会研究深化资本市场改革，午间罕见发布通稿，首提资本市场事关经济发展大局及发挥“国家队”稳市作用，提振A股强劲反弹。",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%81%E5%A4%A7%E5%88%B8%E5%95%86%E8%A7%A3%E8%AF%BB%E5%9B%BD%E5%B8%B8%E4%BC%9A%E7%A8%B3%E5%B8%82%E4%BF%A1%E5%8F%B7&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -355,12 +334,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_256a7clt",
-      "title": "尊界汽车亮相广州车展独立展台",
+      "id": "feed_4vl9cxqi",
+      "title": "“国家队”“工具箱”如何稳股市",
       "src": "热搜／论坛",
       "date": "2026-11-28",
-      "body": "11月27日，尊界汽车携尊界S800等车型以独立展台亮相2026广州车展，其首款SUV在专属区域展示，预计2027年年初上市。",
-      "url": "https://www.baidu.com/s?wd=%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6%E4%BA%AE%E7%9B%B8%E5%B9%BF%E5%B7%9E%E8%BD%A6%E5%B1%95%E7%8B%AC%E7%AB%8B%E5%B1%95%E5%8F%B0&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "11月27日，国务院常务会议释放稳股市关键信号，明确“资本市场事关经济发展大局”。会议提出以“国家队”发挥类“平准基金”托底功能，并用“工具箱”完善“长钱”入市配套政策。受此影响，资本市场立即作出积极反应，科创50创下历史单日第三大涨幅。",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D%E2%80%9C%E5%B7%A5%E5%85%B7%E7%AE%B1%E2%80%9D%E5%A6%82%E4%BD%95%E7%A8%B3%E8%82%A1%E5%B8%82&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
