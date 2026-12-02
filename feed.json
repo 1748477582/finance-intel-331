@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:01:50.756Z",
+  "generatedAt": "2026-12-02T10:51:51.232Z",
   "watch": [
     "equity",
     "bond"
@@ -14,7 +14,7 @@
   },
   "intel": [
     {
-      "id": "feed_vw90f1d1",
+      "id": "feed_y23g3e4o",
       "title": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -34,7 +34,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_creloet1",
+      "id": "feed_a3yog1p0",
       "title": "《中国儿童发展纲要（2021—2030年）》中期统计监测报告",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -54,7 +54,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_o2kk3u4z",
+      "id": "feed_sgq96bqj",
       "title": "2026年11月中国采购经理指数运行情况",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -74,7 +74,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_t9nl6mlg",
+      "id": "feed_qkj00t66",
       "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
       "src": "国家统计局",
       "date": "2026-11-27",
@@ -94,7 +94,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_vuew9k32",
+      "id": "feed_kl9sx1aq",
       "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
       "src": "国家统计局",
       "date": "2026-11-24",
@@ -114,7 +114,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_5z3nn03x",
+      "id": "feed_8eblq9n0",
       "title": "10月份国民经济运行总体平稳、向新向优",
       "src": "国家统计局",
       "date": "2026-11-16",
@@ -134,7 +134,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_8xuwv30h",
+      "id": "feed_qywu0yyf",
       "title": "中国人民银行发布《中国金融稳定报告（2026）》",
       "src": "中国人民银行",
       "date": "2026-11-27",
@@ -154,7 +154,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_cij8thxu",
+      "id": "feed_eu13sjqs",
       "title": "中国人民银行有关部门负责人就《大额存单管理办法》答记者问",
       "src": "中国人民银行",
       "date": "2026-11-27",
@@ -174,7 +174,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_hwqugmti",
+      "id": "feed_sfecr4aa",
       "title": "中国人民银行有关部门负责人就《人民币存贷款利率管理规定》答记者问",
       "src": "中国人民银行",
       "date": "2026-11-27",
@@ -194,7 +194,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_u8tly893",
+      "id": "feed_ozpfc9wm",
       "title": "中国人民银行召开党的二十届五中全会精神宣讲报告会",
       "src": "中国人民银行",
       "date": "2026-11-21",
@@ -214,7 +214,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_3p8tpgq8",
+      "id": "feed_5sgl6e8o",
       "title": "2026年10月金融市场运行情况",
       "src": "中国人民银行",
       "date": "2026-11-20",
@@ -234,7 +234,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_axb1t41o",
+      "id": "feed_pw5szpsv",
       "title": "中国人民银行公告﹝2026﹞第29号",
       "src": "中国人民银行",
       "date": "2026-11-20",
@@ -254,12 +254,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_s1ue13za",
-      "title": "【拉加德：欧洲央行维持审慎渐进的货币政策应对方式仍属适当】当地时间11月30日，欧洲央行行长克里斯蒂娜·拉加德表示，面对…",
+      "id": "feed_uuwopc8j",
+      "title": "英国央行货币政策委员曼恩：所有行为研究均指向通胀具有持续性。",
       "src": "新浪财经 7x24",
-      "date": "2026-12-01",
-      "body": "【拉加德：欧洲央行维持审慎渐进的货币政策应对方式仍属适当】当地时间11月30日，欧洲央行行长克里斯蒂娜·拉加德表示，面对伊朗冲突推高通胀带来的压力，欧洲央行将继续采取审慎渐进的货币政策应对方式。她指出，通胀前景面临的风险仍偏向上行，但欧元区经济在应对能源成本上涨及此前货币紧缩政策方面表现出较强韧性。拉加德表示，在不确定性仍处高位的情况下，审慎调整政策仍是适当做法，欧洲央行此前的行动已使其能够充分监测后续经济数据。她预计，2026年经济增长将高于欧洲央行9月的预测，并强调央行希望将通胀控制在中期目标水平。",
-      "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqvsq9720626.d.html",
+      "date": "2026-12-02",
+      "body": "英国央行货币政策委员曼恩：所有行为研究均指向通胀具有持续性。",
+      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatvvi0954988.d.html",
       "event": "",
       "flow": "shift",
       "slow": false,
@@ -275,12 +275,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_gibyjvfi",
-      "title": "中东土豪扑向中国",
+      "id": "feed_3o6owxdb",
+      "title": "巴菲特生前最后警告",
       "src": "热搜／论坛",
-      "date": "2026-12-01",
-      "body": "2026年前三季度，全球主权基金对中国投资额达142亿美元，其中海湾地区主权基金占比近70%。中东资本对中国投资已从重仓新能源延伸至全方位押注AI等硬科技。分析指出，此举既是对冲石油耗尽担忧，也因中国宏观经济底盘稳固，能为全球投资者提供分散欧美市场风险的配置选择。",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E4%B8%9C%E5%9C%9F%E8%B1%AA%E6%89%91%E5%90%91%E4%B8%AD%E5%9B%BD&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-02",
+      "body": "当地时间1日，沃伦·巴菲特离世，享年96岁。此前，他多次警告美股已类似赌场，投机赌博心态高涨。今年全球资产普遍重创，其坚守保守投资、坐拥创纪录现金的策略被证明正确。他还强调需控制通胀，称终结牛市的将是出乎意料的事情。",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%94%9F%E5%89%8D%E6%9C%80%E5%90%8E%E8%AD%A6%E5%91%8A&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -295,12 +295,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_rzje8mel",
-      "title": "金店经理：涨价时反而买的人多",
+      "id": "feed_1zazsheo",
+      "title": "新央企来了",
       "src": "热搜／论坛",
-      "date": "2026-12-01",
-      "body": "近期金价持续下调，客户多处于观望状态。金店经理表示，一旦金价回升，客户反而会增多。此前其发现每年七夕前是金价最低点，过年时会有涨价高峰。顾客预感过年肯定还会再上涨，认为现阶段入手饰品更合适。",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E5%BA%97%E7%BB%8F%E7%90%86%EF%BC%9A%E6%B6%A8%E4%BB%B7%E6%97%B6%E5%8F%8D%E8%80%8C%E4%B9%B0%E7%9A%84%E4%BA%BA%E5%A4%9A&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-02",
+      "body": "经国务院批准，组建中国特种化工集团有限公司，由国务院国有资产监督管理委员会代表国务院履行出资人职责，列入国务院国有资产监督管理委员会履行出资人职责的企业名单。",
+      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%A4%AE%E4%BC%81%E6%9D%A5%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -315,12 +315,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_4z4bc5vv",
-      "title": "Anthropic股价暴涨16%",
+      "id": "feed_ikgpmitq",
+      "title": "巴菲特每天喝5罐可乐",
       "src": "热搜／论坛",
-      "date": "2026-12-01",
-      "body": "12月1日，据福布斯报道，周一，Anthropic的股价上涨了15.9%，感恩节后累计涨超20%。本月初，Anthropic的股票在IPO当天开盘价为111.50美元，一度突破115美元，市值超过2万亿美元。",
-      "url": "https://www.baidu.com/s?wd=Anthropic%E8%82%A1%E4%BB%B7%E6%9A%B4%E6%B6%A816%25&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-02",
+      "body": "当地时间12月1日，伯克希尔-哈撒韦公司发布讣告称，名誉董事长巴菲特去世，享年96岁。这位积累约1600亿美元财富的“股神”生前以反差强烈的饮食方式闻名：他48年不喝白开水，每天喝5罐可乐，拒吃日料，早餐常吃麦当劳且从不饮酒。",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -335,12 +335,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_7rvlo4ry",
-      "title": "美股三大指数收涨 存储股集体大涨",
+      "id": "feed_lplri8d0",
+      "title": "小米再涨价",
       "src": "热搜／论坛",
-      "date": "2026-12-01",
-      "body": "12月1日消息，美股三大指数集体收涨，纳指涨1.45%，标普500涨0.65%，道指涨0.1%。存储股集体大涨，西部数据、希捷科技涨超10%，美光科技涨超6%。",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E6%94%B6%E6%B6%A8+%E5%AD%98%E5%82%A8%E8%82%A1%E9%9B%86%E4%BD%93%E5%A4%A7%E6%B6%A8&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-02",
+      "body": "12月1日，有博主称小米及REDMI多款手机与平板现新一轮调价，涨幅100至1000元，小米客服确认部分产品价格有变动。此前因存储成本飙升，小米年内已多轮调价。",
+      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E5%86%8D%E6%B6%A8%E4%BB%B7&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -355,12 +355,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_34thwvfn",
-      "title": "宇树王兴兴：当前芯片产能远远不够",
+      "id": "feed_emjzz1wp",
+      "title": "巴菲特为何一生只投两家中国企业",
       "src": "热搜／论坛",
-      "date": "2026-12-01",
-      "body": "11月30日，宇树科技董事长王兴兴在第九届中国企业论坛上表示，随着AI能力不断增强，未来数据和算力最为关键。针对行业现状，他指出当前芯片产能远远不够，未来需求将呈数十倍至数百倍增长，大规模提升芯片产能是产业发展的迫切需求。",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%8E%8B%E5%85%B4%E5%85%B4%EF%BC%9A%E5%BD%93%E5%89%8D%E8%8A%AF%E7%89%87%E4%BA%A7%E8%83%BD%E8%BF%9C%E8%BF%9C%E4%B8%8D%E5%A4%9F&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-02",
+      "body": "当地时间12月1日，巴菲特离世。回顾其六十多年投资生涯，他真正大手笔买入的中国企业仅中石油和比亚迪。他投资始终将“看懂生意”放首位，买入因价格低于企业真实价值，卖出因透支预期，拒绝将个股收益与国家大势绑定。",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%BA%E4%BD%95%E4%B8%80%E7%94%9F%E5%8F%AA%E6%8A%95%E4%B8%A4%E5%AE%B6%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
