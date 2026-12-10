@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-09T11:20:28.734Z",
+  "generatedAt": "2026-12-10T03:00:10.139Z",
   "watch": [
     "equity",
     "bond"
   ],
   "stat": {
-    "total": 25,
+    "total": 17,
     "llm": 0,
     "stats": 6,
     "pbc": 6,
-    "sina724": 8,
+    "sina724": 0,
     "baidutop": 5
   },
   "intel": [
     {
-      "id": "feed_5j14fde8",
+      "id": "feed_mo37qax1",
       "title": "2026年11月份居民消费价格同比上涨0.6%",
       "src": "国家统计局",
       "date": "2026-12-09",
@@ -34,7 +34,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_rt1b7bnm",
+      "id": "feed_0fz5i545",
       "title": "2026年11月份工业生产者出厂价格同比上涨5.3%环比下降0.3%",
       "src": "国家统计局",
       "date": "2026-12-09",
@@ -54,7 +54,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_lwyx5kc5",
+      "id": "feed_fvaunh9l",
       "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
       "src": "国家统计局",
       "date": "2026-12-04",
@@ -74,7 +74,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_6vgezzs9",
+      "id": "feed_yjjk8717",
       "title": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -94,7 +94,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_xxslsw1v",
+      "id": "feed_gosxsw4f",
       "title": "《中国儿童发展纲要（2021—2030年）》中期统计监测报告",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -114,7 +114,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_vyzega9h",
+      "id": "feed_pga802k4",
       "title": "2026年11月中国采购经理指数运行情况",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -134,7 +134,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_zxgdnycd",
+      "id": "feed_lzwwu4xm",
       "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
       "src": "中国人民银行",
       "date": "2026-12-08",
@@ -154,7 +154,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_73y1yk2m",
+      "id": "feed_9p7xy7qu",
       "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
       "src": "中国人民银行",
       "date": "2026-12-05",
@@ -174,7 +174,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_l52v5vli",
+      "id": "feed_l7r5289r",
       "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议",
       "src": "中国人民银行",
       "date": "2026-12-04",
@@ -194,7 +194,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_pmywjmox",
+      "id": "feed_q8muvqhd",
       "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
       "src": "中国人民银行",
       "date": "2026-12-04",
@@ -214,7 +214,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_f8izgh5n",
+      "id": "feed_zgplrn8n",
       "title": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上的致辞",
       "src": "中国人民银行",
       "date": "2026-12-03",
@@ -234,7 +234,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_33givrcv",
+      "id": "feed_jkpp9e99",
       "title": "中国人民银行发布《中国金融稳定报告（2026）》",
       "src": "中国人民银行",
       "date": "2026-11-27",
@@ -254,180 +254,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_w0j5eq0d",
-      "title": "美房地产企业斯图尔特信息服务公司 ： 正在密切关注中国科技发展。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "美房地产企业斯图尔特信息服务公司 ： 正在密切关注中国科技发展。",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4077431.d.html",
-      "event": "房地产",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_0jhyp0ft",
-      "title": "美房地产企业斯图尔特信息服务公司 ：将通过普通合伙人投资中国高增长公司。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "美房地产企业斯图尔特信息服务公司 ：将通过普通合伙人投资中国高增长公司。",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6914279.d.html",
-      "event": "房地产",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_d6i5qtcw",
-      "title": "俄罗斯财政部2037年OFZ债券需求达8397.9亿卢布。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "俄罗斯财政部2037年OFZ债券需求达8397.9亿卢布。",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0136022.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_i2ivgohm",
-      "title": "德国央行行长纳格尔表示，欧洲央行可能还需再加息一次。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "德国央行行长纳格尔表示，欧洲央行可能还需再加息一次。",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4075744.d.html",
-      "event": "",
-      "flow": "less",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_xfkzjrwb",
-      "title": "【中国动力：2027年度拟开展不超55亿元外汇衍生品交易】中国动力公告称，公司2027年度拟新开展外汇衍生品交易额度不超…",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "【中国动力：2027年度拟开展不超55亿元外汇衍生品交易】中国动力公告称，公司2027年度拟新开展外汇衍生品交易额度不超过55亿元（含等值外币），其中与商业银行交易额度30亿元，与关联方中船财务交易额度25亿元，预计任一交易日持有的最高合约价值不超过76亿元，预计占用金融机构授信额度不超过17亿元。交易品种为远期结售汇，目的为套期保值，资金来源为自有资金，交易期限至股东会审议通过下年度金融衍生业务之日止。该事项已经公司董事会审议通过，尚需提交股东会审议，存在市场、流动性、履约等风险。",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4070303.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_lwiozr7m",
-      "title": "【深圳证监局联合多部门推动辖区上市公司稳市值稳预期】近日，深圳证监局联合深圳市委金融办、人民银行深圳市分行、深圳金融监管…",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "【深圳证监局联合多部门推动辖区上市公司稳市值稳预期】近日，深圳证监局联合深圳市委金融办、人民银行深圳市分行、深圳金融监管局组织辖区上市公司座谈，传达证监会关于稳市场稳预期相关工作部署，引导上市公司用好用足股票回购增持再贷款等各项政策工具开展回购增持，鼓励上市公司结合三季报经营业绩等情况充分展示良好发展态势，稳定市场预期、提振投资者信心。辖区40家重点上市公司及多家头部银行、证券公司代表参加。2026年前三季度，辖区432家上市公司营业收入及净利润分别同比增长12.61%、8.67%，两项核心指标增速均优于全国平均水平，创近五年新高。2026年以来辖区80家公司发布回购计划191亿元，26家公司发布增持计划18.37亿元，规模均创历史新高；269家上市公司年度现金分红1458.16亿元，86家次公司派发中期分红563.48亿元，稳健经营、积极回报投资者的态势进一步巩固。下一步，深圳证监局将进一步加强与有关部门的协同联动，扎实做好政策宣导、服务对接与监管指引，持续推动各项稳市政策工具落地见效，全力维护辖区资本市场平稳健康运行。（深圳证监局）",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0125459.d.html",
-      "event": "",
-      "flow": "less",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_xviybkuy",
-      "title": "南非统计局：南非9月零售销售同比修正为2.5%（调查预估为2.4%）。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "南非统计局：南非9月零售销售同比修正为2.5%（调查预估为2.4%）。",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6357097.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_tz13sqjy",
-      "title": "南非统计局：截至10月底的三个月，南非零售额同比增长2.6%。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-09",
-      "body": "南非统计局：截至10月底的三个月，南非零售额同比增长2.6%。",
-      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6356812.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_6t5dk42n",
-      "title": "水箱厂改给AI降温 三星1000亿买了",
+      "id": "feed_w6h9hxci",
+      "title": "出口飙涨超1300% 国产爆款全球下单",
       "src": "热搜／论坛",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "body": "热榜话题，无数据、无信源、无政策依据。",
-      "url": "https://www.baidu.com/s?wd=%E6%B0%B4%E7%AE%B1%E5%8E%82%E6%94%B9%E7%BB%99AI%E9%99%8D%E6%B8%A9+%E4%B8%89%E6%98%9F1000%E4%BA%BF%E4%B9%B0%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
+      "url": "https://www.baidu.com/s?wd=%E5%87%BA%E5%8F%A3%E9%A3%99%E6%B6%A8%E8%B6%851300%25+%E5%9B%BD%E4%BA%A7%E7%88%86%E6%AC%BE%E5%85%A8%E7%90%83%E4%B8%8B%E5%8D%95&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -442,12 +274,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_nhr3b8qz",
-      "title": "为什么中国车主喜欢又大又长的车",
+      "id": "feed_k6a705fk",
+      "title": "上市不到1月降价千元 华为星芒回应",
       "src": "热搜／论坛",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "body": "热榜话题，无数据、无信源、无政策依据。",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%AD%E5%9B%BD%E8%BD%A6%E4%B8%BB%E5%96%9C%E6%AC%A2%E5%8F%88%E5%A4%A7%E5%8F%88%E9%95%BF%E7%9A%84%E8%BD%A6&sa=fyb_finance&rsv_dl=fyb_finance",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E5%B8%82%E4%B8%8D%E5%88%B01%E6%9C%88%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83+%E5%8D%8E%E4%B8%BA%E6%98%9F%E8%8A%92%E5%9B%9E%E5%BA%94&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -462,12 +294,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_xdwxkgjg",
-      "title": "多家机构发声：A股筑底基本完成",
+      "id": "feed_ni8tjg25",
+      "title": "黄仁勋基本年薪降至1美元",
       "src": "热搜／论坛",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "body": "热榜话题，无数据、无信源、无政策依据。",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E6%9C%BA%E6%9E%84%E5%8F%91%E5%A3%B0%EF%BC%9AA%E8%82%A1%E7%AD%91%E5%BA%95%E5%9F%BA%E6%9C%AC%E5%AE%8C%E6%88%90&sa=fyb_finance&rsv_dl=fyb_finance",
+      "url": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9F%BA%E6%9C%AC%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -482,12 +314,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_e88usuom",
-      "title": "字节内部全员信",
+      "id": "feed_lmr39hcc",
+      "title": "贴息政策倒计时 银行坐不住了",
       "src": "热搜／论坛",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "body": "热榜话题，无数据、无信源、无政策依据。",
-      "url": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E5%86%85%E9%83%A8%E5%85%A8%E5%91%98%E4%BF%A1&sa=fyb_finance&rsv_dl=fyb_finance",
+      "url": "https://www.baidu.com/s?wd=%E8%B4%B4%E6%81%AF%E6%94%BF%E7%AD%96%E5%80%92%E8%AE%A1%E6%97%B6+%E9%93%B6%E8%A1%8C%E5%9D%90%E4%B8%8D%E4%BD%8F%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -502,12 +334,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_v4qwht31",
-      "title": "传余承东不再直接负责华为大模型业务",
+      "id": "feed_45fu9nx5",
+      "title": "美联储宣布加息25个基点",
       "src": "热搜／论坛",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "body": "热榜话题，无数据、无信源、无政策依据。",
-      "url": "https://www.baidu.com/s?wd=%E4%BC%A0%E4%BD%99%E6%89%BF%E4%B8%9C%E4%B8%8D%E5%86%8D%E7%9B%B4%E6%8E%A5%E8%B4%9F%E8%B4%A3%E5%8D%8E%E4%B8%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%9A%E5%8A%A1&sa=fyb_finance&rsv_dl=fyb_finance",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
