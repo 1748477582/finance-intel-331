@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-11T05:52:21.233Z",
+  "generatedAt": "2026-12-12T05:52:52.585Z",
   "watch": [
     "equity",
     "bond"
   ],
   "stat": {
-    "total": 13,
+    "total": 11,
     "llm": 0,
     "stats": 6,
     "pbc": "error: fetch failed",
-    "sina724": 2,
+    "sina724": "error: fetch failed",
     "baidutop": 5
   },
   "intel": [
     {
-      "id": "feed_sm5e40jg",
+      "id": "feed_9sghqfvy",
       "title": "国家统计局关于2026年粮食产量数据的公告",
       "src": "国家统计局",
       "date": "2026-12-11",
-      "body": "",
+      "body": "年全国粮食播种面积、单位面积产量和总产量分别如下：一、全国粮食播种面积119592千公顷（179388万亩），比2025年增加183千公顷（275万亩），增长0.2%。其中谷物[1]播种面积101401千公顷（152102万亩），比2025年增加782千公顷（1174万亩），增长0.8%。二、全国粮食单位面积产量6040公斤/公顷（403公斤/亩），比2025年增加53.3公斤/公顷（3.6公斤/亩），增长0.9%。其中谷物单位面积产量6597公斤/公顷（440公斤/亩），比2025年增加35.7公斤/公顷（2.4公斤/亩），增长0.5%。三、全国粮食总产量72235万吨（14447亿斤），比2025年增加747万吨（149亿斤），增长1.0%。其中谷物产量66896万吨（13379亿斤），比2025年增加876万吨（175亿斤），增长1.3%。国家统计局2026年12月11日注：[1]谷物主要包括稻谷、小麦、玉米及谷子、高粱、大麦、燕麦和荞麦等。表1 2026年全国粮食播种面积、总产量及单位面积产量情况播种面积（千公顷）总产量（万吨）单位面积产量（公斤/公顷）全年粮食119592.2 72234.6 6040.1一、分季节1、夏粮26532.4 15053.1 5673.5 2、早稻4744.3 2829.2 5963.4 3、秋粮88315.5 54352.3 6154.3二、分品种1、谷物101401.3 66896.3 6597.2其中：稻谷28957.8 20930.0 7227.8小麦23403.9 14023.5 5992.0玉米46085.9 30990.7 6",
       "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
       "event": "",
       "flow": "shift",
@@ -34,7 +34,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_tswe6h6d",
+      "id": "feed_vsr4mfmu",
       "title": "2026年11月份居民消费价格同比上涨0.6%",
       "src": "国家统计局",
       "date": "2026-12-09",
@@ -54,7 +54,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_kyaxao9w",
+      "id": "feed_iz7l3ent",
       "title": "2026年11月份工业生产者出厂价格同比上涨5.3%环比下降0.3%",
       "src": "国家统计局",
       "date": "2026-12-09",
@@ -74,7 +74,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_wz0q1b8h",
+      "id": "feed_yj01udxq",
       "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
       "src": "国家统计局",
       "date": "2026-12-04",
@@ -94,7 +94,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_iminwtuc",
+      "id": "feed_w2qn18re",
       "title": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -114,7 +114,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_f974dofd",
+      "id": "feed_pp8k6div",
       "title": "《中国儿童发展纲要（2021—2030年）》中期统计监测报告",
       "src": "国家统计局",
       "date": "2026-11-30",
@@ -134,54 +134,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_xfvq5gyf",
-      "title": "10年期日本国债收益率下跌10.5个基点至2.530%。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-11",
-      "body": "10年期日本国债收益率下跌10.5个基点至2.530%。",
-      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3360946.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_543z8yz0",
-      "title": "2年期日本国债收益率下跌3.0个基点，至1.790%。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-11",
-      "body": "2年期日本国债收益率下跌3.0个基点，至1.790%。",
-      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4954399.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_fnkoitxi",
-      "title": "中央定调股市和楼市",
+      "id": "feed_ntljrtnl",
+      "title": "GPT-6.3 Astra 深夜掀桌",
       "src": "热搜／论坛",
-      "date": "2026-12-11",
-      "body": "12月9日至10日，中央经济工作会议在北京举行，对房地产和资本市场作出新部署，均强调“稳”。解读指出，房地产被移入推动经济转型发展命题，不再仅是风险源；股市稳市机制完善意味着从被动应对向主动防范转变。",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E8%82%A1%E5%B8%82%E5%92%8C%E6%A5%BC%E5%B8%82&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-12",
+      "body": "12月12日深夜，OpenAI正式发布新一代旗舰模型GPT-6.3 Astra。新模型首次具备原生音视频理解能力，并引入「持续模式」允许AI独立工作数小时，Plus等用户使用额度增至上一代3倍。",
+      "url": "https://www.baidu.com/s?wd=GPT-6.3+Astra+%E6%B7%B1%E5%A4%9C%E6%8E%80%E6%A1%8C&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -196,12 +154,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_82ti6sk3",
-      "title": "34年前钱学森写下新能源汽车神预言",
+      "id": "feed_gx6jqmmk",
+      "title": "雷军回应“被喊话来长沙车展打掼蛋”",
       "src": "热搜／论坛",
-      "date": "2026-12-11",
-      "body": "34年前，1992年8月22日，钱学森致信邹家华副总理，建议中国跳过汽柴油阶段直接进入新能源阶段，呼吁研发蓄电池汽车。同年9月该建议获赞成，电动汽车首次列入国家重大科技计划。2025年，我国新能源汽车产销连续11年居全球第一，预言已成现实。",
-      "url": "https://www.baidu.com/s?wd=34%E5%B9%B4%E5%89%8D%E9%92%B1%E5%AD%A6%E6%A3%AE%E5%86%99%E4%B8%8B%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E7%A5%9E%E9%A2%84%E8%A8%80&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-12",
+      "body": "12月11日，长沙车展举办车舱掼蛋大赛，有选手喊话小米创办人、董事长兼CEO雷军 ，邀请他来车上打掼蛋。12日，雷军发文回应：掼蛋，我好久没打了，水平不太行。",
+      "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%9B%9E%E5%BA%94%E2%80%9C%E8%A2%AB%E5%96%8A%E8%AF%9D%E6%9D%A5%E9%95%BF%E6%B2%99%E8%BD%A6%E5%B1%95%E6%89%93%E6%8E%BC%E8%9B%8B%E2%80%9D&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -216,12 +174,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_2ktk4rzh",
-      "title": "刚宣布适配 iPhone Duo微信又翻车了",
+      "id": "feed_ivwa3c1z",
+      "title": "安卓跑起苹果iOS 一个App搞定",
       "src": "热搜／论坛",
-      "date": "2026-12-11",
-      "body": "近日，多名用户反映iPhone Duo更新微信后在外屏发送语音消息时频繁遭遇卡顿、触控失灵等情况。腾讯客服称已记录核实。此前12月4日，苹果高管刚发帖宣布微信完成适配。",
-      "url": "https://www.baidu.com/s?wd=%E5%88%9A%E5%AE%A3%E5%B8%83%E9%80%82%E9%85%8D+iPhone+Duo%E5%BE%AE%E4%BF%A1%E5%8F%88%E7%BF%BB%E8%BD%A6%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-12",
+      "body": "本周，开源项目iDroid上架GitHub，使安卓手机无需刷机即可直接运行iOS应用。它通过下载苹果固件并在用户态扮演XNU内核实现运行。目前iDroid虽能运行，但存在卡顿、兼容性差及安全风险，且或面临苹果合规争议。",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%8D%93%E8%B7%91%E8%B5%B7%E8%8B%B9%E6%9E%9CiOS+%E4%B8%80%E4%B8%AAApp%E6%90%9E%E5%AE%9A&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -236,12 +194,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_bet2dtv3",
-      "title": "为啥超市都爱上了自有品牌",
+      "id": "feed_pfk1ycl4",
+      "title": "冲刺IPO的巴奴在偷偷涨价",
       "src": "热搜／论坛",
-      "date": "2026-12-11",
-      "body": "近期，山姆、盒马等超市自有品牌商品成批上架，洽洽、统一等一线国民品牌沦为幕后代工厂。文章解读此现象原因：传统超市受电商冲击利润下滑，倒逼其借自有品牌砍掉中间环节夺回定价权；且消费者不再迷信大牌、看重性价比，渠道门店沉淀口碑成信任载体。",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E5%95%A5%E8%B6%85%E5%B8%82%E9%83%BD%E7%88%B1%E4%B8%8A%E4%BA%86%E8%87%AA%E6%9C%89%E5%93%81%E7%89%8C&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-12",
+      "body": "截至12月4日，巴奴上市备案状态显示为“征求意见”。今年11月，多地消费者发现巴奴多款菜品涨价0.5至2元，巴奴以静默期为由拒回应。分析认为，巴奴净利率仅个位数，低于同行，其涨价背后或许叠加着上市时间窗口与对赌压力的倒逼。",
+      "url": "https://www.baidu.com/s?wd=%E5%86%B2%E5%88%BAIPO%E7%9A%84%E5%B7%B4%E5%A5%B4%E5%9C%A8%E5%81%B7%E5%81%B7%E6%B6%A8%E4%BB%B7&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -256,12 +214,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_jpb0kowf",
-      "title": "中央定调2027年经济 大量钱流向这里",
+      "id": "feed_o19qb4v1",
+      "title": "门店回应小米SU7智驾实线变道撞货车",
       "src": "热搜／论坛",
-      "date": "2026-12-11",
-      "body": "12月9日至10日，中央经济工作会议部署2027年经济工作，提出适当提高养老金、年底向困难群众发放一次性生活补助，着力扩内需、推进 “四稳”；实施更加积极有效的财政政策，稳妥推进房地产新模式落地，完善资本市场稳市机制，提升微观主体获得感。",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E5%A4%A7%E9%87%8F%E9%92%B1%E6%B5%81%E5%90%91%E8%BF%99%E9%87%8C&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-12",
+      "body": "12月11日，一小米SU7车主反映车辆在辅助驾驶状态下实线变道，车尾碰撞大货车车头致车辆横摆被推行。车主质疑系统未预警接管，且碰撞瞬间智驾未退出。门店回应称，L2级辅助驾驶出事均属驾驶员全责，有异议只能起诉。",
+      "url": "https://www.baidu.com/s?wd=%E9%97%A8%E5%BA%97%E5%9B%9E%E5%BA%94%E5%B0%8F%E7%B1%B3SU7%E6%99%BA%E9%A9%BE%E5%AE%9E%E7%BA%BF%E5%8F%98%E9%81%93%E6%92%9E%E8%B4%A7%E8%BD%A6&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
