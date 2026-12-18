@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-18T05:22:01.133Z",
+  "generatedAt": "2026-12-18T17:43:18.774Z",
   "watch": [
     "equity",
     "bond"
   ],
   "stat": {
-    "total": 17,
+    "total": 29,
     "llm": 0,
     "stats": 6,
     "pbc": 6,
-    "sina724": 0,
+    "sina724": 12,
     "baidutop": 5
   },
   "intel": [
     {
-      "id": "feed_ehjoyr6k",
+      "id": "feed_pw3gtest",
       "title": "11月份经济运行总体平稳向新向优态势明显",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -34,7 +34,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_84h9fxjb",
+      "id": "feed_9zu0dkq9",
       "title": "2026年11月份规模以上工业增加值增长4.6%",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -54,7 +54,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_4zh31hhc",
+      "id": "feed_2faf6gsj",
       "title": "2026年1—11月份全国固定资产投资基本情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -74,7 +74,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_9ghrdnag",
+      "id": "feed_58ur56e3",
       "title": "2026年1—11月份全国房地产市场基本情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -94,7 +94,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_lh0hxhte",
+      "id": "feed_2v09ldsl",
       "title": "2026年1—11月份社会消费品零售总额增长1.0%",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -114,7 +114,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_21tgvart",
+      "id": "feed_oi0zt4pv",
       "title": "2026年11月份能源生产情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -134,7 +134,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_pdkpmj1o",
+      "id": "feed_ns67pgbr",
       "title": "中越金融与货币合作工作组第七次会议召开",
       "src": "中国人民银行",
       "date": "2026-12-16",
@@ -154,7 +154,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_w6pi6ux6",
+      "id": "feed_ahh1mh88",
       "title": "中国普惠金融指标分析报告（2025年）",
       "src": "中国人民银行",
       "date": "2026-12-15",
@@ -174,7 +174,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_mrr6nbt6",
+      "id": "feed_t0iq1gi3",
       "title": "2026年11月金融统计数据报告",
       "src": "中国人民银行",
       "date": "2026-12-14",
@@ -194,7 +194,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_mm8u6o87",
+      "id": "feed_2pxw2yj6",
       "title": "中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神",
       "src": "中国人民银行",
       "date": "2026-12-11",
@@ -214,7 +214,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_jjc7st90",
+      "id": "feed_s26s8pg7",
       "title": "中国人民银行公告﹝2026﹞第31号",
       "src": "中国人民银行",
       "date": "2026-12-11",
@@ -234,7 +234,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_1lsgi02v",
+      "id": "feed_t2vvokto",
       "title": "中国人民银行澳门金融管理局联合公告",
       "src": "中国人民银行",
       "date": "2026-12-11",
@@ -254,12 +254,264 @@
       "use": "signal"
     },
     {
-      "id": "feed_ekzrz7rp",
-      "title": "以色列间谍软件公司用AI攻破微信",
+      "id": "feed_ph01cqbj",
+      "title": "巴西财政部表示，外债回购操作是提升主权收益率曲线流动性和效率的一种可能选项。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部表示，外债回购操作是提升主权收益率曲线流动性和效率的一种可能选项。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0501032.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "policy",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_v4ljxvsn",
+      "title": "巴西财政部表示，正在研究相关举措，使非居民投资者能够通过欧洲清算银行和明讯银行投资巴西国内政府债券。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部表示，正在研究相关举措，使非居民投资者能够通过欧洲清算银行和明讯银行投资巴西国内政府债券。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequrx1098637.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "policy",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_k4pj3wyb",
+      "title": "【美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%】美国国会预算办公室(CBO)上调了经济增长预期，同…",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "【美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%】美国国会预算办公室(CBO)上调了经济增长预期，同时预计未来几年通胀率将高于此前预期，这也意味着利率将处于更高水平。无党派机构CBO周五发布的经济预测显示，按第四季度同比口径计算，美国经济2026年料增长2.6%，高于2月预测的2.2%。预计2027年和2028年经济增速将放缓至2.2%。谈及未来几年，CBO在报告中表示，“尽管AI相关投资增速放缓，但在此期间仍将保持强劲势头。”这类投资包括企业在数据中心、计算机、电力基础设施、软件以及人工智能建设其他相关领域的支出。以美联储青睐的通胀指标衡量，今年年底通胀率将达到3.7%，高于此前预测的2.7%。CBO预计，个人消费支出(PCE)价格指数涨幅到2029年将放缓至2.1%，距离决策者实现2%的通胀目标仍有一定差距。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequta9101981.d.html",
+      "event": "美联储",
+      "flow": "less",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "hard",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_00l5x94s",
+      "title": "巴西财政部：我们认为可持续债券是补充性工具。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部：我们认为可持续债券是补充性工具。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequta9101828.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "policy",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_uv021qrd",
+      "title": "巴西财政部：继2026年重返欧元市场后，我们的目标是在不同货币和期限上建立基准。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部：继2026年重返欧元市场后，我们的目标是在不同货币和期限上建立基准。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0499409.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "policy",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_81js7wnd",
+      "title": "巴西财政部表示，已备足外汇资源，可覆盖2027年全部到期外债。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部表示，已备足外汇资源，可覆盖2027年全部到期外债。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequta9100811.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "policy",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_be52nkie",
+      "title": "巴西财政部将2027年债务平均到期期限目标设定为3.7至4.1年。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部将2027年债务平均到期期限目标设定为3.7至4.1年。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequry5786496.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "policy",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_2mof3886",
+      "title": "巴西财政部：2027年与外汇挂钩的债券将占未偿公共债务的3%至7%。未来12个月内到期的公共债务在2027年将保持在15…",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部：2027年与外汇挂钩的债券将占未偿公共债务的3%至7%。未来12个月内到期的公共债务在2027年将保持在15%至19%之间。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequrx1096847.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "hard",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_u6py7gip",
+      "title": "巴西财政部：与Selic利率挂钩的债券预计将在2027年占未偿公共债务的47%至51%。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部：与Selic利率挂钩的债券预计将在2027年占未偿公共债务的47%至51%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequry5786344.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "hard",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_9vwg4s9j",
+      "title": "巴西财政部：2027年固定利率债券将占未偿公共债务的22%至26%。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部：2027年固定利率债券将占未偿公共债务的22%至26%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequta9100419.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "hard",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_4qcexpkl",
+      "title": "巴西财政部在年度融资计划中将2027年公共债务目标设定在10.900万亿至11.500万亿雷亚尔之间。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "巴西财政部在年度融资计划中将2027年公共债务目标设定在10.900万亿至11.500万亿雷亚尔之间。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequrx1096595.d.html",
+      "event": "",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "hard",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_qhq728sn",
+      "title": "参议院民主党领袖舒默：关税问题已列入我们前100天的议程。",
+      "src": "新浪财经 7x24",
+      "date": "2026-12-19",
+      "body": "参议院民主党领袖舒默：关税问题已列入我们前100天的议程。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0497681.d.html",
+      "event": "关税",
+      "flow": "shift",
+      "slow": false,
+      "read": "",
+      "fields": [
+        "f1",
+        "f2"
+      ],
+      "chains": [],
+      "inc": "policy",
+      "multi": false,
+      "hot": false,
+      "use": "signal"
+    },
+    {
+      "id": "feed_99pvz8f3",
+      "title": "明年5000万部新手机用二手内存",
       "src": "热搜／论坛",
       "date": "2026-12-18",
-      "body": "12月17日，多伦多大学Citizen Lab发布报告披露，以色列间谍软件公司Candiru利用AI工具攻破腾讯微信安全漏洞，黑客仅发送一条好友请求即可“零点击”感染安卓手机。受影响用户分布在中国、以色列、芬兰和也门。",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E9%97%B4%E8%B0%8D%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%E7%94%A8AI%E6%94%BB%E7%A0%B4%E5%BE%AE%E4%BF%A1&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "近日，调研机构Counterpoint发布报告预计，2027年全球搭载回收存储芯片的智能手机出货量将超5000万部。起因是AI热潮挤压存储芯片供应致手机厂商采购成本上涨，回收芯片可节省约40%至60%成本。",
+      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B45000%E4%B8%87%E9%83%A8%E6%96%B0%E6%89%8B%E6%9C%BA%E7%94%A8%E4%BA%8C%E6%89%8B%E5%86%85%E5%AD%98&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -274,12 +526,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_b1cj8pvb",
-      "title": "海南封关一年成果亮眼",
+      "id": "feed_uv6f2ked",
+      "title": "猎头今年赚翻了",
       "src": "热搜／论坛",
       "date": "2026-12-18",
-      "body": "海南自由贸易港全岛封关运作一年来，“零关税”等系列政策全面实施，高水平开放红利持续释放。截至11月30日，“零关税”综合享惠货值为386.4亿元，同比增长34.2%；“零关税”综合受惠面达78.9%。",
-      "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%8D%97%E5%B0%81%E5%85%B3%E4%B8%80%E5%B9%B4%E6%88%90%E6%9E%9C%E4%BA%AE%E7%9C%BC&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "今年以来，大模型与具身智能赛道融资火爆，头部猎头因候选人高薪与高费率赚得盆满钵满，有人年入700万。此前，应届博士年包可达数百万，猎头跨洋抢人白热化。但行至年末秋招，创业公司融资降温，企业迟迟不发offer，AI猎头的时间窗口正逐渐关闭。",
+      "url": "https://www.baidu.com/s?wd=%E7%8C%8E%E5%A4%B4%E4%BB%8A%E5%B9%B4%E8%B5%9A%E7%BF%BB%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -294,12 +546,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_urvc71ne",
-      "title": "全球首款卷轴屏手机要来了",
+      "id": "feed_0071emyr",
+      "title": "维秘开始在中国讲“舒服”",
       "src": "热搜／论坛",
       "date": "2026-12-18",
-      "body": "三星最早可能在明年推出一款全新的智能手机，其将采用可卷曲的屏幕，类似于卷轴般展开屏幕，这也有望成为全球首款商用卷轴屏智能手机。据悉三星已经于12月9日在韩国提交了Z Flex的商标申请，随后还在英国、欧盟和澳大利亚提交了商标申请。",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE%E5%8D%B7%E8%BD%B4%E5%B1%8F%E6%89%8B%E6%9C%BA%E8%A6%81%E6%9D%A5%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "过去几年，维秘全球市场经历过关店和营收下滑，中国业务也曾连续亏损，2019年大秀取消后，这一品牌最具代表性的营销活动停办了6年，直到2024年才恢复。如今，大秀重新启动，中国市场也换了打法。截至2026年9月，维秘中国业务收入同比增长38.2%，净利增4500万港元。",
+      "url": "https://www.baidu.com/s?wd=%E7%BB%B4%E7%A7%98%E5%BC%80%E5%A7%8B%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%AE%B2%E2%80%9C%E8%88%92%E6%9C%8D%E2%80%9D&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -314,12 +566,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_4b5ownaq",
-      "title": "林肯把豪华车卖进15万元级仍没销量",
+      "id": "feed_99un4c4a",
+      "title": "耐克股价接近腰斩",
       "src": "热搜／论坛",
       "date": "2026-12-18",
-      "body": "2026年前11个月，林肯四款国产主力车型合计零售同比下滑43.22%。林肯将豪华车卖进15万元级市场，新款林肯Z上市即降价近三成，但低价难换销量，经销商陷入亏损。此前，林肯自2022年后未推全新车型且无新能源车。",
-      "url": "https://www.baidu.com/s?wd=%E6%9E%97%E8%82%AF%E6%8A%8A%E8%B1%AA%E5%8D%8E%E8%BD%A6%E5%8D%96%E8%BF%9B15%E4%B8%87%E5%85%83%E7%BA%A7%E4%BB%8D%E6%B2%A1%E9%94%80%E9%87%8F&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "当地时间12月17日美股盘后，耐克集团公布最新财报。截至11月30日的2027财年第二季度，耐克营收同比下降11%至110.23亿美元，净利润同比下降31%至5.43亿美元，均不及市场预期。财报公布后，耐克股价盘后下跌约2%，今年以来累计跌幅接近50%。",
+      "url": "https://www.baidu.com/s?wd=%E8%80%90%E5%85%8B%E8%82%A1%E4%BB%B7%E6%8E%A5%E8%BF%91%E8%85%B0%E6%96%A9&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -334,12 +586,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_erh0lq5u",
-      "title": "可以给“大肥鱼”打电话了",
+      "id": "feed_u6f2606b",
+      "title": "字节把一批90后推上牌桌",
       "src": "热搜／论坛",
       "date": "2026-12-18",
-      "body": "近日，DeepSeek上线“语音助手”功能，支持陪聊、问答等。该功能提供四种音色更换，并接入苹果iOS灵动岛及荣耀、小米等安卓设备灵动胶囊，支持锁屏挂断和关闭麦克风。",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%AF%E4%BB%A5%E7%BB%99%E2%80%9C%E5%A4%A7%E8%82%A5%E9%B1%BC%E2%80%9D%E6%89%93%E7%94%B5%E8%AF%9D%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
+      "body": "12月16日，字节CEO梁汝波亮相火山引擎大会，透露AI战事进入深水区正调整组织机制。此前，字节靠扁平透明与赛马机制，提拔主导视频模型走红的29岁员工曾妍等一批90后年轻高管走向权力核心。",
+      "url": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E6%8A%8A%E4%B8%80%E6%89%B990%E5%90%8E%E6%8E%A8%E4%B8%8A%E7%89%8C%E6%A1%8C&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
