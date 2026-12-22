@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-21T21:03:03.284Z",
+  "generatedAt": "2026-12-22T06:43:18.152Z",
   "watch": [
     "equity",
     "bond"
   ],
   "stat": {
-    "total": 21,
+    "total": 12,
     "llm": 0,
     "stats": 6,
-    "pbc": 6,
-    "sina724": 4,
+    "pbc": "error: fetch failed",
+    "sina724": 1,
     "baidutop": 5
   },
   "intel": [
     {
-      "id": "feed_t2p449it",
+      "id": "feed_fkt3iubl",
       "title": "11月份经济运行总体平稳向新向优态势明显",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -34,7 +34,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_ovd4rzs6",
+      "id": "feed_ulznjh2p",
       "title": "2026年11月份规模以上工业增加值增长4.6%",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -54,7 +54,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_ojurx2ml",
+      "id": "feed_8ow8h5hb",
       "title": "2026年1—11月份全国固定资产投资基本情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -74,7 +74,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_5sappucb",
+      "id": "feed_845o87xr",
       "title": "2026年1—11月份全国房地产市场基本情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -94,7 +94,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_9rmbxbj8",
+      "id": "feed_iv5dflxs",
       "title": "2026年1—11月份社会消费品零售总额增长1.0%",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -114,7 +114,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_ppek9e29",
+      "id": "feed_qsrz8qxh",
       "title": "2026年11月份能源生产情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -134,195 +134,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_j0dggjro",
-      "title": "中国人民银行公告〔2026〕第32号",
-      "src": "中国人民银行",
-      "date": "2026-12-18",
-      "body": "中国人民银行公告〔2026〕第32号术语表常见问题-->网站地图更新日志--> -->无障碍浏览English Version信息公开新闻发布法律法规货币政策宏观审慎信贷政策金融市场金融稳定调查统计银行会计支付体系金融科技人民币经理国库国际交往人员招录学术交流征信管理反洗钱党建工作服务互动政务公开政策解读公告信息图文直播央行研究音频视频市场动态网上展厅报告下载报刊年鉴网送文告办事大厅在线申报下载中心网上调查意见征集金融知识关于我们|我的位置:沟通交流>沟通交流>新闻中国人民银行公告〔2026〕第32号字号大中小文章来源：2026-12-19 15:00:03打印本页关闭窗口为促进中国与葡语国家贸易投资便利化，进一步支持澳门发挥中国与葡语国家商贸合作服务平台作用，中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。中国人民银行2026年12月18日打印本页关闭窗口法律声明|联系我们|设为首页|加入收藏|网站地图京ICP备05073439号网站标识码：bm25000001京公网安备11010202000016号网站主办单位：中国人民银行办公厅最佳分辨率：1024*768",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121819194927060/index.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_6difi8in",
-      "title": "中越金融与货币合作工作组第七次会议召开",
-      "src": "中国人民银行",
-      "date": "2026-12-16",
-      "body": "中越金融与货币合作工作组第七次会议召开术语表常见问题-->网站地图更新日志--> -->无障碍浏览English Version信息公开新闻发布法律法规货币政策宏观审慎信贷政策金融市场金融稳定调查统计银行会计支付体系金融科技人民币经理国库国际交往人员招录学术交流征信管理反洗钱党建工作服务互动政务公开政策解读公告信息图文直播央行研究音频视频市场动态网上展厅报告下载报刊年鉴网送文告办事大厅在线申报下载中心网上调查意见征集金融知识关于我们|我的位置:沟通交流>沟通交流>新闻中越金融与货币合作工作组第七次会议召开字号大中小文章来源：2026-12-16 15:49:21打印本页关闭窗口2026年12月15日，中越金融与货币合作工作组第七次会议在北京召开。中国人民银行副行长宣昌能与越南国家银行副行长范进勇共同主持会议。双方就中越两国近期宏观经济金融形势与货币政策、双边本币合作、跨境支付合作等双方共同关心的议题进行了交流。打印本页关闭窗口法律声明|联系我们|设为首页|加入收藏|网站地图京ICP备05073439号网站标识码：bm25000001京公网安备11010202000016号网站主办单位：中国人民银行办公厅最佳分辨率：1024*768",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121614334152205/index.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_uk0gt60h",
-      "title": "中国普惠金融指标分析报告（2025年）",
-      "src": "中国人民银行",
-      "date": "2026-12-15",
-      "body": "中国普惠金融指标分析报告（2025年）术语表常见问题-->网站地图更新日志--> -->无障碍浏览English Version信息公开新闻发布法律法规货币政策宏观审慎信贷政策金融市场金融稳定调查统计银行会计支付体系金融科技人民币经理国库国际交往人员招录学术交流征信管理反洗钱党建工作服务互动政务公开政策解读公告信息图文直播央行研究音频视频市场动态网上展厅报告下载报刊年鉴网送文告办事大厅在线申报下载中心网上调查意见征集金融知识关于我们|我的位置:沟通交流>沟通交流>新闻中国普惠金融指标分析报告（2025年）字号大中小文章来源：2026-12-15 18:00:02打印本页关闭窗口2025年是“十四五”规划收官之年，也是谋划“十五五”金融高质量发展的重要节点。面对外部环境复杂多变、国内经济回升向好基础仍需巩固的形势，中国人民银行等金融管理部门坚持以习近平新时代中国特色社会主义思想为指导，多措并举加大对重点领域和薄弱环节的金融供给，着力推进普惠金融高质量发展，更加有效服务实体经济。为全面反映2025年中国普惠金融发展情况，中国人民银行按惯例组织开展普惠金融问卷调查和指标填报，从使用情况、可得性、质量等多维度反映普惠金融发展情况。综合指标数据和相关情况看，各有关部门深刻把握金融工作的政治性、人民性，持续提升普惠金融发展质效。综合运用多种货币政策工具，保持流动性充裕；持续抓好金融支持民营经济发展壮大政策措施落地见效，提升金融服务能力水平，开展小微企业增信会计数据标准深化试点工作；深入实施金融支持乡村全面振兴专项行动，推广畜禽活体、农业设施等抵押贷款模式，推动盘活农村资产资源要素；优化民生",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121514500148849/index.html",
-      "event": "",
-      "flow": "shift",
-      "slow": true,
-      "read": "",
-      "fields": [
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_phunwfqi",
-      "title": "2026年11月金融统计数据报告",
-      "src": "中国人民银行",
-      "date": "2026-12-14",
-      "body": "",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121415432414320/index.html",
-      "event": "",
-      "flow": "shift",
-      "slow": true,
-      "read": "",
-      "fields": [
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_wxwqdr7w",
-      "title": "中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神",
-      "src": "中国人民银行",
-      "date": "2026-12-11",
-      "body": "",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121119092744949/index.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_i1xu0d0y",
-      "title": "中国人民银行公告﹝2026﹞第31号",
-      "src": "中国人民银行",
-      "date": "2026-12-11",
-      "body": "",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114325423163/index.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_tgamlyj8",
-      "title": "美联储：摩根大通、美国银行将在2027年面临更高的全球系统重要性银行（GSIB）附加资本要求。",
+      "id": "feed_qc60v6n9",
+      "title": "【“反AI交易”推动印度股市收复年内全部跌幅】印度股市出现过山车式反弹，Nifty 500指数已扭转2026年年初以来的…",
       "src": "新浪财经 7x24",
       "date": "2026-12-22",
-      "body": "美联储：摩根大通、美国银行将在2027年面临更高的全球系统重要性银行（GSIB）附加资本要求。",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7354280.d.html",
-      "event": "美联储",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_1absscmq",
-      "title": "韩国11月PPI年率 6.6%，前值由7.20%修正为7.3%。韩国11月PPI月率 -0.4%，前值由-0.1%修正为…",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-22",
-      "body": "韩国11月PPI年率 6.6%，前值由7.20%修正为7.3%。韩国11月PPI月率 -0.4%，前值由-0.1%修正为0%。",
-      "url": "https://zhibo.sina.com.cn/api/zhibo/feed?page=1&page_size=30&zhibo_id=152&tag_id=0&dire=f&dpc=1",
-      "event": "PPI",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_xqomzcvd",
-      "title": "美国财政部：截至12月18日，美国政府距离41.1万亿美元的借款上限还有4485亿美元。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-22",
-      "body": "美国财政部：截至12月18日，美国政府距离41.1万亿美元的借款上限还有4485亿美元。",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1014605.d.html",
-      "event": "",
-      "flow": "shift",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "hard",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_tmhhcpwa",
-      "title": "新西兰联储主席Breman：GDP数据显示经济复苏弱于预期。",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-22",
-      "body": "新西兰联储主席Breman：GDP数据显示经济复苏弱于预期。",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1011815.d.html",
+      "body": "【“反AI交易”推动印度股市收复年内全部跌幅】印度股市出现过山车式反弹，Nifty 500指数已扭转2026年年初以来的跌势，年内基本持平。此前，全球科技股遭遇抛售，投资者因印度缺乏前沿AI概念股而转向该国。今年早些时候，受伊朗战争影响，印度股市和卢比一度大幅走弱，Nifty 500最大跌幅达14%，卢比兑美元最多贬值7%。11月美国中期选举后，市场担忧AI繁荣的可持续性，资金开始重新配置至印度。资金面方面，外国投资者上月净买入印度股票173亿美元，创历史纪录，但全年仍净卖出103亿美元。截至9月底的季度，印度GDP同比增长7.9%，高于央行预期；卢比自10月接近历史低位以来升值逾4%。不过，印度通胀10月突破央行6%的容忍上限，且Nifty50远期市盈率仍达18倍，估值相对其他新兴市场偏高。分析师认为，后续走势仍受油价、大宗商品及贸易协定等因素影响。",
+      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeytry0996923.d.html",
       "event": "GDP",
       "flow": "shift",
       "slow": false,
@@ -332,18 +149,18 @@
         "f2"
       ],
       "chains": [],
-      "inc": "policy",
+      "inc": "hard",
       "multi": false,
       "hot": false,
       "use": "signal"
     },
     {
-      "id": "feed_q913hfdh",
-      "title": "日本东京房价大崩盘",
+      "id": "feed_ra7sw1qu",
+      "title": "玛莎拉蒂跌破35万？门店：为清库存",
       "src": "热搜／论坛",
-      "date": "2026-12-21",
-      "body": "12月21日，日本东京核心六区房价持续下跌，11月挂牌价平均降幅达8.5%，创2005年以来新高，近六成房源降价。市中心公寓均价已连续7个月下跌，库存攀升至6449套，创历史新高。",
-      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC%E6%88%BF%E4%BB%B7%E5%A4%A7%E5%B4%A9%E7%9B%98&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-22",
+      "body": "12月21日，山东济南玛莎拉蒂门店工作人员确认，网传该店Grecale车型售价34.98万元属实。工作人员表示，降价系为清厂家库存，车辆均为未上牌新车，目前仅剩2辆。",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E8%B7%8C%E7%A0%B435%E4%B8%87%EF%BC%9F%E9%97%A8%E5%BA%97%EF%BC%9A%E4%B8%BA%E6%B8%85%E5%BA%93%E5%AD%98&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -358,12 +175,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_szycb1tn",
-      "title": "宝马5系国补裸车价22.98万？客服回应",
+      "id": "feed_o8rmijxl",
+      "title": "金饰克价再度跌破1100元",
       "src": "热搜／论坛",
-      "date": "2026-12-21",
-      "body": "12月21日，针对网传“宝马5系国补后裸车22.98万”海报，宝马官方客服及北京4S店销售回应称该海报非官方发布。客服表示具体价格以经销商为准；北京某4S店销售称，525车型落地约28万，另一家裸车最低约25.4万。",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%9D%E9%A9%AC5%E7%B3%BB%E5%9B%BD%E8%A1%A5%E8%A3%B8%E8%BD%A6%E4%BB%B722.98%E4%B8%87%EF%BC%9F%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-22",
+      "body": "12月22日，国内多家黄金珠宝品牌足金首饰价格下调，克价再度跌破1100元，老凤祥等品牌单日跌幅达15至19元。",
+      "url": "https://www.baidu.com/s?wd=%E9%87%91%E9%A5%B0%E5%85%8B%E4%BB%B7%E5%86%8D%E5%BA%A6%E8%B7%8C%E7%A0%B41100%E5%85%83&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -378,12 +195,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_zn1arae0",
-      "title": "DeepSeek将首次向普通用户收费",
+      "id": "feed_revna81z",
+      "title": "GPT-Ada让机器人20分钟学会弹钢琴",
       "src": "热搜／论坛",
-      "date": "2026-12-21",
-      "body": "DeepSeek即将在网页和App端推出付费功能。不同于主流AI助手普遍采用的订阅制，DeepSeek选择了按量计费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。这将是DeepSeek成立以来，首次向网页和App端的普通用户提供付费服务。",
-      "url": "https://www.baidu.com/s?wd=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-22",
+      "body": "12月21日，OpenAI推出GPT-Ada，可让机器人约20分钟学会弹钢琴，还能应对陌生任务，具身智能加速落地。",
+      "url": "https://www.baidu.com/s?wd=GPT-Ada%E8%AE%A9%E6%9C%BA%E5%99%A8%E4%BA%BA20%E5%88%86%E9%92%9F%E5%AD%A6%E4%BC%9A%E5%BC%B9%E9%92%A2%E7%90%B4&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -398,12 +215,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_5728gael",
-      "title": "追觅回应传言：200亿欠款消息不实",
+      "id": "feed_61ij78i0",
+      "title": "DeepSeek 按量计费",
       "src": "热搜／论坛",
-      "date": "2026-12-21",
-      "body": "12月21日，追觅回应称正落实货款支付、否认“欠款200亿”，承认因业务调整薪酬节奏改变。此前12月中旬，追觅被曝一级子公司6.1亿股权被冻结，出现供应商货款逾期。自5月起追觅激进扩张受阻，员工从2.3万降至6000上下。",
-      "url": "https://www.baidu.com/s?wd=%E8%BF%BD%E8%A7%85%E5%9B%9E%E5%BA%94%E4%BC%A0%E8%A8%80%EF%BC%9A200%E4%BA%BF%E6%AC%A0%E6%AC%BE%E6%B6%88%E6%81%AF%E4%B8%8D%E5%AE%9E&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-22",
+      "body": "DeepSeek将在网页和App端推出付费功能，网页和App端默认免费，用户用完免费额度后，可自行开启付费功能，并在免费和付费模式之间切换。收费标准参考DeepSeek API的价格，付费用户后续还可获得其他权益。",
+      "url": "https://www.baidu.com/s?wd=DeepSeek+%E6%8C%89%E9%87%8F%E8%AE%A1%E8%B4%B9&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -418,12 +235,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_n5grlje5",
-      "title": "国家发改委主任主持召开民企座谈会",
+      "id": "feed_vpzdvjrg",
+      "title": "3家日企被美列入出口管制清单",
       "src": "热搜／论坛",
-      "date": "2026-12-21",
-      "body": "12月21日，国家发展改革委主任郑栅洁主持召开民营企业座谈会，与来自粮油加工、工程机械制造、电子器件制造、批发零售、人工智能应用领域的鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技等5家企业负责人深入交流，围绕落实中央经济工作会议决策部署、推动经济持续向新向优向好发展听取意见建议。",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%8F%91%E6%94%B9%E5%A7%94%E4%B8%BB%E4%BB%BB%E4%B8%BB%E6%8C%81%E5%8F%AC%E5%BC%80%E6%B0%91%E4%BC%81%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-22",
+      "body": "当地时间12月18日，美国商务部将Ubitus等3家日企列入出口管制清单，指其涉嫌违规转运AI半导体及服务器，涉事企业将面临英伟达先进芯片禁购。",
+      "url": "https://www.baidu.com/s?wd=3%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BE%8E%E5%88%97%E5%85%A5%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B8%85%E5%8D%95&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
