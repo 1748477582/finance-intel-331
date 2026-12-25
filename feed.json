@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-24T18:44:09.155Z",
+  "generatedAt": "2026-12-25T05:58:58.733Z",
   "watch": [
     "equity",
     "bond"
   ],
   "stat": {
-    "total": 20,
+    "total": 19,
     "llm": 0,
     "stats": 6,
     "pbc": 6,
-    "sina724": 3,
+    "sina724": 2,
     "baidutop": 5
   },
   "intel": [
     {
-      "id": "feed_jrqyujv5",
+      "id": "feed_21i3xzif",
       "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
       "src": "国家统计局",
       "date": "2026-12-24",
@@ -34,7 +34,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_z5s6ov1y",
+      "id": "feed_gfbxu7r7",
       "title": "11月份经济运行总体平稳向新向优态势明显",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -54,7 +54,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_6t6n1qwj",
+      "id": "feed_piuxonw5",
       "title": "2026年11月份规模以上工业增加值增长4.6%",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -74,7 +74,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_9vhfxj50",
+      "id": "feed_kiuyobwc",
       "title": "2026年1—11月份全国固定资产投资基本情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -94,7 +94,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_l7x47vt6",
+      "id": "feed_dzhhm51e",
       "title": "2026年1—11月份全国房地产市场基本情况",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -114,7 +114,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_d6wnp1dt",
+      "id": "feed_1b063rvk",
       "title": "2026年1—11月份社会消费品零售总额增长1.0%",
       "src": "国家统计局",
       "date": "2026-12-15",
@@ -134,7 +134,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_s7f3vccz",
+      "id": "feed_ng3tevx2",
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "src": "中国人民银行",
       "date": "2026-12-24",
@@ -154,7 +154,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_dakcahl9",
+      "id": "feed_tb5nupkj",
       "title": "2027年贵金属纪念币项目发行计划",
       "src": "中国人民银行",
       "date": "2026-12-24",
@@ -174,7 +174,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_dgyemq2w",
+      "id": "feed_0w05vbau",
       "title": "2027年普通纪念币发行计划",
       "src": "中国人民银行",
       "date": "2026-12-24",
@@ -194,7 +194,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_ji9bmd3d",
+      "id": "feed_xxokzz5k",
       "title": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议",
       "src": "中国人民银行",
       "date": "2026-12-24",
@@ -214,7 +214,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_my54os55",
+      "id": "feed_zw7e259x",
       "title": "中国人民银行副行长宣昌能出席金砖国家财政和央行副手视频会",
       "src": "中国人民银行",
       "date": "2026-12-24",
@@ -234,7 +234,7 @@
       "use": "signal"
     },
     {
-      "id": "feed_nwcialvk",
+      "id": "feed_g2qmuve5",
       "title": "2026年11月金融市场运行情况",
       "src": "中国人民银行",
       "date": "2026-12-23",
@@ -254,34 +254,13 @@
       "use": "signal"
     },
     {
-      "id": "feed_i6toa8hd",
-      "title": "土耳其财政部长：市场监管机构将于下周采取提高自由流通股比例的措施。",
+      "id": "feed_yxm46kcn",
+      "title": "【成都今年土拍收官，全年揽金630亿】12月25日，成都拍卖一宗位于成都市中心城区武侯区的61亩住宅用地，由成都武侯宜居…",
       "src": "新浪财经 7x24",
       "date": "2026-12-25",
-      "body": "土耳其财政部长：市场监管机构将于下周采取提高自由流通股比例的措施。",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7205405.d.html",
-      "event": "",
-      "flow": "less",
-      "slow": false,
-      "read": "",
-      "fields": [
-        "f1",
-        "f2"
-      ],
-      "chains": [],
-      "inc": "policy",
-      "multi": false,
-      "hot": false,
-      "use": "signal"
-    },
-    {
-      "id": "feed_rxkonv3t",
-      "title": "周四（12月24日），美联储隔夜逆回购协议（RRP）使用规模为8.5亿美元（交易对手1家），上个交易日报14.15亿美元…",
-      "src": "新浪财经 7x24",
-      "date": "2026-12-25",
-      "body": "周四（12月24日），美联储隔夜逆回购协议（RRP）使用规模为8.5亿美元（交易对手1家），上个交易日报14.15亿美元。",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7195311.d.html",
-      "event": "美联储",
+      "body": "【成都今年土拍收官，全年揽金630亿】12月25日，成都拍卖一宗位于成都市中心城区武侯区的61亩住宅用地，由成都武侯宜居乐业房地产开发有限公司以底价竞得，成交总价约7.99亿元，楼面地价10900元/平方米。至此，成都2026年住宅用地土拍收官，全年呈现量升价落的态势。 中指研究院成都公司总经理黄雪表示，成都2026年全年共计宅地成交165宗，成交规划建面约1050万平方米，收金约630亿元。全年来看，成都土拍市场呈现出成交扩量、地价回归、金额集中核心区的特征，土地要素配置效率与价格预期，都在回归更可持续的区间。（一财）",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirau0854696.d.html",
+      "event": "房地产",
       "flow": "shift",
       "slow": false,
       "read": "",
@@ -296,12 +275,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_mmbfw43k",
-      "title": "加拿大统计局初步估计，11月批发贸易环比可能增长1.3%。",
+      "id": "feed_0aro8wg9",
+      "title": "【总投资超1080亿元，北京市102个项目向民间资本公开推介】近日，北京市发改委会同各区再次梳理筛选了一批科技创新、基础…",
       "src": "新浪财经 7x24",
       "date": "2026-12-25",
-      "body": "加拿大统计局初步估计，11月批发贸易环比可能增长1.3%。",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhiix6852656.d.html",
+      "body": "【总投资超1080亿元，北京市102个项目向民间资本公开推介】近日，北京市发改委会同各区再次梳理筛选了一批科技创新、基础设施、公共服务、城市更新等领域项目，面向民间资本开展公开推介工作。本次推介项目均符合首都城市功能定位，投资回报机制明确、具备一定收益水平、有投资需求且条件相对成熟，项目共计102个，总投资约1082亿元，拟引入民间资本约499亿元。（新京报）",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirci6493299.d.html",
       "event": "",
       "flow": "shift",
       "slow": false,
@@ -317,12 +296,12 @@
       "use": "signal"
     },
     {
-      "id": "feed_tu3ks3zm",
-      "title": "Anthropic收书850吨扫描后全销毁",
+      "id": "feed_yubevqbl",
+      "title": "“电子产品之母”爆发 价格大涨",
       "src": "热搜／论坛",
-      "date": "2026-12-24",
-      "body": "近日，法庭文件披露Anthropic于2024年初启动“巴拿马计划”，在东亚采购超850吨图书，扫描数字化后销毁原件用于AI训练；其CEO还被指亲自批准下载盗版书籍用于训练。",
-      "url": "https://www.baidu.com/s?wd=Anthropic%E6%94%B6%E4%B9%A6850%E5%90%A8%E6%89%AB%E6%8F%8F%E5%90%8E%E5%85%A8%E9%94%80%E6%AF%81&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-25",
+      "body": "印制电路板（PCB）是承载并连接电子元器件的基础部件，广泛应用于家电、汽车、通信设备和服务器，被称为“电子产品之母”。今年以来，AI算力需求快速增长，叠加上游电子布、覆铜板等原材料供应紧张，带动PCB价格快速上涨。",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%88%86%E5%8F%91+%E4%BB%B7%E6%A0%BC%E5%A4%A7%E6%B6%A8&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -337,12 +316,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_ke0opq88",
-      "title": "2027年房地产怎么干？官方最新定调",
+      "id": "feed_2jouenul",
+      "title": "京东2026年终奖公告",
       "src": "热搜／论坛",
-      "date": "2026-12-24",
-      "body": "12月23日至24日，全国住房城乡建设工作会议在北京召开，部署2027年重点工作并明确四项重点任务。其中，住房和房地产工作的首要任务是推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
-      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E6%88%BF%E5%9C%B0%E4%BA%A7%E6%80%8E%E4%B9%88%E5%B9%B2%EF%BC%9F%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%AE%9A%E8%B0%83&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-25",
+      "body": "12月25日，京东集团发布2026年终奖发放计划通知。因2027年春节提前，年终奖相应提前发放，O序列2月3日到账，P序列2月25日到账。薪酬结构升级，今年升级为20薪的部门内，绩效A+将获得12倍月薪年终奖；采销同事将达到全年平均26薪，上不封顶。",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -357,12 +336,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_6k6sq6al",
-      "title": "飞行背包 中国人真的能飞了",
+      "id": "feed_mntfcv5f",
+      "title": "“北京有、首尔无”说明了什么",
       "src": "热搜／论坛",
-      "date": "2026-12-24",
-      "body": "目前，新一代飞行背包在浙江试飞。该装备现已实现自动飞行，未来有望应用于船岸间快速抵达、陆地越障等场景，甚至可能发展为私人飞行装备。",
-      "url": "https://www.baidu.com/s?wd=%E9%A3%9E%E8%A1%8C%E8%83%8C%E5%8C%85+%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9C%9F%E7%9A%84%E8%83%BD%E9%A3%9E%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-25",
+      "body": "23日，韩国《朝鲜日报》发文反思首尔缺乏北京式的AI产业集群，指出韩国AI产业链各环节“各自为战”，硬件类企业占比近96%而应用类仅约3%。韩业界担忧产业链割裂，呼吁加强整合。",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -377,12 +356,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_a6cavu2v",
-      "title": "中国汽车业的利润去哪了",
+      "id": "feed_qdk4lr5j",
+      "title": "财政部：2027年要适当提高养老金",
       "src": "热搜／论坛",
-      "date": "2026-12-24",
-      "body": "2026年前10个月，中国汽车业营收达到9.06万亿元同比增长1.9%，却少赚约1000亿元，利润率降至3.2%。价格战虽缓和，但汽车业遭遇AI扩张与大宗商品涨价引发的成本危机。芯片电池等成本飙升，叠加国内乘用车销量大降22.4%及重复建设内耗，行业利润遭多重挤压。",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E7%9A%84%E5%88%A9%E6%B6%A6%E5%8E%BB%E5%93%AA%E4%BA%86&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-25",
+      "body": "12月24日至25日，全国财政工作会议在北京召开。会议要求，2027年要更加注重投资于人，着力保障和改善民生。具体措施包括适当提高城乡居民基础养老金和退休人员基本养老金，落实育儿补贴政策等，以促进高质量充分就业并优化各项公共服务。",
+      "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A2027%E5%B9%B4%E8%A6%81%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
@@ -397,12 +376,12 @@
       "use": "noise"
     },
     {
-      "id": "feed_bufmdbtl",
-      "title": "抢到羊币羊钞就能稳稳赚钱吗",
+      "id": "feed_m8wi07lu",
+      "title": "今年最火小生意两个月赚了上千万",
       "src": "热搜／论坛",
-      "date": "2026-12-24",
-      "body": "12月22日至23日，2027年贺岁羊币、羊钞线上预约已全部完成。此前，央行公告将于2027年1月5日发行该批纪念币钞。目前实物尚未兑换，二手平台已出现溢价交易。解读指出，受预约门槛趋严及新规限制，买卖纪念币钞并非稳赚不赔。",
-      "url": "https://www.baidu.com/s?wd=%E6%8A%A2%E5%88%B0%E7%BE%8A%E5%B8%81%E7%BE%8A%E9%92%9E%E5%B0%B1%E8%83%BD%E7%A8%B3%E7%A8%B3%E8%B5%9A%E9%92%B1%E5%90%97&sa=fyb_finance&rsv_dl=fyb_finance",
+      "date": "2026-12-25",
+      "body": "10月，义乌商人阿杰的捏捏工厂接到海外商超订单。此前，今年3月黄油条捏捏在海外走红，订单暴增致使工厂两月赚上千万。随后因价格战，阿杰于6月转型研发脆皮捏捏，通过改进包装解决运损难题，上月流水达500万元，获商超长线订单。",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87&sa=fyb_finance&rsv_dl=fyb_finance",
       "event": "",
       "flow": "more",
       "slow": false,
